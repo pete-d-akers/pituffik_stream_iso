@@ -10,7 +10,7 @@ To cite these data or code, please use the Zenodo DOI of the version you used.
 
 ## Changes in this version
 
-- New analysis script (version 3), which replaces the earlier script and produces all figures of the paper and its supporting information.
+- New analysis script (version 3), which replaces the earlier script and produces all figures of the paper and its supporting information except Figure S2 (photographs).
 - The main mixing model now uses flat priors (0.25 for each source, standard deviation 0.33). The mixing model output files have been replaced.
 - The lentic end member now has 22 samples from 11 lakes and pools. It previously had 25 samples from 13.
 - New data files: sensitivity scenario output, full-season lentic samples, aged snow samples, modeled discharge, and long-term weather records.
