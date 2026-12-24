@@ -11,17 +11,14 @@ sample_id,date,latitude,longitude,elevation,d18O,d2H,dxs,site_name_original,catc
 2019_065_LoonPond_22072019,22/07/2019,76.5441,-68.4679,136,-0.0134,-0.126,-0.019,Loon Pond,Pituffik,North River,lentic,lake,0
 2018_112_MossyBottomPond_06.07.18,06/07/2018,76.5437,-68.479,136,-0.0173,-0.145,-0.007,Mossy Bottom Pond,Pituffik,North River,lentic,lake,0
 2019_123_MossyBottomPond_26072019,26/07/2019,76.5437,-68.479,136,-0.014,-0.132,-0.02,Mossy Bottom Pond,Pituffik,North River,lentic,lake,0
-2018_189_ParisPond_1,24/07/2018,76.5182,-68.4411,190,-0.0173,-0.142,-0.004,Paris Pond,Pituffik,North River,lentic,lake,0
 2018_278_PartyHouseLake_1,23/08/2018,76.5432,-68.4122,161,-0.0158,-0.132,-0.006,Party House Lake,Pituffik,North River,lentic,lake,0
 2019_091_PartyHouseLake_23072019,23/07/2019,76.5432,-68.4122,161,-0.0154,-0.13,-0.007,Party House Lake,Pituffik,North River,lentic,lake,0
 2018_267_PowerLake_1,23/08/2018,76.5462,-68.5516,178,-0.0154,-0.13,-0.007,Power Lake,Pituffik,North River,lentic,lake,0
 2019_207_PowerLake_30072019,30/07/2019,76.5462,-68.5516,178,-0.0148,-0.127,-0.009,Power Lake,Pituffik,North River,lentic,lake,0
 2018_200_DLaunchLake_07.08.18,07/08/2018,76.5105,-68.88,86,-0.0178,-0.141,0.001,D Launch Lake,Sioraq,South River,lentic,lake,0
 2019_069_DLaunncLake_22072019,22/07/2019,76.5105,-68.88,86,-0.0174,-0.14,-0.001,D Launch Lake,Sioraq,South River,lentic,lake,0
-2018_020_NorthMountainRoadPool_1,22/06/2018,76.5441,-68.6105,249,-0.0179,-0.145,-0.002,North Mountain Road Pool,Pituffik,North River,lentic,pool,0
 2018_277_NorthMountainRoadPool_1,23/08/2018,76.5441,-68.6105,249,-0.0167,-0.137,-0.003,North Mountain Road Pool,Pituffik,North River,lentic,pool,0
 2019_203_NorthMountainPool_30072019,30/07/2019,76.5441,-68.6105,249,-0.0147,-0.128,-0.01,North Mountain Road Pool,Pituffik,North River,lentic,pool,0
-2018_263_PytheasPlainPool_1,21/08/2018,76.5661,-68.2384,368,-0.0172,-0.14,-0.002,Pytheas Plain Pool,Pituffik,North River,lentic,pool,0
 2018_127_PMountainPlainPool_07.07.18,07/07/2018,76.4604,-68.631,292,-0.016,-0.133,-0.005,P Mountain Plain Pool,Sioraq,South River,lentic,pool,0
 2019_118_PMountainPlainPool_25072019,25/07/2019,76.4604,-68.631,292,-0.0126,-0.118,-0.017,P Mountain Plain Pool,Sioraq,South River,lentic,pool,0
 2018_Colgan_firncore_2-3m_mean,25/05/2018,76.3678,-68.0106,802,-0.0183,-0.134,0.012,Colgan firn core 2-3 m,Other,Other,glacial,firn,0
@@ -96,4 +93,4 @@ sample_id,date,latitude,longitude,elevation,d18O,d2H,dxs,site_name_original,catc
 2018_303_DLaunchSnow_16.11.18,16/11/2018,76.5112,-68.8967,153,-0.0281,-0.207,0.018,D Launch Snow,Sioraq,South River,snowpack,premelt,0
 2018_286_IceRampCaveIce_05.11.18,05/11/2018,76.4111,-68.2997,500,-0.0214,-0.159,0.012,Ice Ramp Cave Ice,Sioraq,South River,snowpack,premelt,0
 2018_283_IceRampSnow_05.11.18,05/11/2018,76.4111,-68.2997,500,-0.0259,-0.191,0.016,Ice Ramp Snow,Sioraq,South River,snowpack,premelt,0
-2018_284_IceRampSnow2_05.11.18,05/11/2018,76.4111,-68.2997,500,-0.0236,-0.172,0.017,Ice Ramp Snow,Sioraq,South River,snowpack,premelt,0
+2018_284_IceRampSnow2_05.11.18,05/11/2018,76.4111,-68.2997,500,-0.0236,-0.172,0.017,Ice Ramp Snow 2nd Sample,Sioraq,South River,snowpack,premelt,0

@@ -1,0 +1,37 @@
+﻿sample_id,date,latitude,longitude,elevation,d18O,d2H,dxs,site_name_original,catchment_name,alt_catchment_name,qc_flag
+2018_119_BlackshoreLake_1,06/07/2018,76.5405,-68.4088,159,-0.0195,-0.154,0.002,Blackshore Lake,Pituffik,North River,0
+2019_092_Blackshorelake_23072019,23/07/2019,76.5405,-68.4088,159,-0.019,-0.155,-0.003,Blackshore Lake,Pituffik,North River,0
+2018_118_BMEWSBacksideLake_1,06/07/2018,76.5451,-68.39,171,-0.0203,-0.159,0.003,BMEWS Backside Lake,Pituffik,North River,0
+2019_090_BMEWSBacksideLake_23072019,23/07/2019,76.5451,-68.39,171,-0.0203,-0.166,-0.004,BMEWS Backside Lake,Pituffik,North River,0
+2018_113_LakeAqua_1,06/07/2018,76.5427,-68.4931,129,-0.0173,-0.141,-0.003,Lake Aqua,Pituffik,North River,0
+2019_063_LakeAqua_22072019,22/07/2019,76.5427,-68.4931,129,-0.0161,-0.137,-0.008,Lake Aqua,Pituffik,North River,0
+2018_115_LonesomeCabinLake_1,06/07/2018,76.5404,-68.4956,127,-0.0172,-0.14,-0.002,Lonesome Cabin Lake,Pituffik,North River,0
+2019_064_LonesomeCabinLake_22072019,22/07/2019,76.5404,-68.4956,127,-0.0165,-0.137,-0.005,Lonesome Cabin Lake,Pituffik,North River,0
+2018_111_LoonPond_1,06/07/2018,76.5441,-68.4679,136,-0.0161,-0.137,-0.008,Loon Pond,Pituffik,North River,0
+2018_274_LoonPond_1,23/08/2018,76.5441,-68.4679,136,-0.0142,-0.127,-0.013,Loon Pond,Pituffik,North River,0
+2019_065_LoonPond_22072019,22/07/2019,76.5441,-68.4679,136,-0.0134,-0.126,-0.019,Loon Pond,Pituffik,North River,0
+2018_112_MossyBottomPond_06.07.18,06/07/2018,76.5437,-68.479,136,-0.0173,-0.145,-0.007,Mossy Bottom Pond,Pituffik,North River,0
+2019_123_MossyBottomPond_26072019,26/07/2019,76.5437,-68.479,136,-0.014,-0.132,-0.02,Mossy Bottom Pond,Pituffik,North River,0
+2018_117_PartyHouseLake_1,06/07/2018,76.5432,-68.4122,161,-0.0163,-0.134,-0.004,Party House Lake,Pituffik,North River,0
+2018_278_PartyHouseLake_1,23/08/2018,76.5432,-68.4122,161,-0.0158,-0.132,-0.006,Party House Lake,Pituffik,North River,0
+2019_091_PartyHouseLake_23072019,23/07/2019,76.5432,-68.4122,161,-0.0154,-0.13,-0.007,Party House Lake,Pituffik,North River,0
+2018_017_PowerLake_1,19/06/2018,76.5462,-68.5516,178,-0.0169,-0.139,-0.004,Power Lake,Pituffik,North River,0
+2018_022_PowerLake_1,22/06/2018,76.5462,-68.5516,178,-0.0168,-0.138,-0.004,Power Lake,Pituffik,North River,0
+2018_055_PowerLake_1,29/06/2018,76.5462,-68.5516,178,-0.0165,-0.136,-0.004,Power Lake,Pituffik,North River,0
+2018_153_PowerLake_1,12/07/2018,76.5462,-68.5516,178,-0.0159,-0.131,-0.004,Power Lake,Pituffik,North River,0
+2018_188_PowerLake_1,23/07/2018,76.5462,-68.5516,178,-0.0157,-0.131,-0.005,Power Lake,Pituffik,North River,0
+2018_193_PowerLake_30.07.18,30/07/2018,76.5462,-68.5516,178,-0.0156,-0.131,-0.006,Power Lake,Pituffik,North River,0
+2018_207_PowerLake_1,10/08/2018,76.5462,-68.5516,178,-0.0154,-0.13,-0.007,Power Lake,Pituffik,North River,0
+2018_267_PowerLake_1,23/08/2018,76.5462,-68.5516,178,-0.0154,-0.13,-0.007,Power Lake,Pituffik,North River,0
+2019_027_PowerLake_19072019,19/07/2019,76.5462,-68.5516,178,-0.0152,-0.129,-0.007,Power Lake,Pituffik,North River,0
+2019_207_PowerLake_30072019,30/07/2019,76.5462,-68.5516,178,-0.0148,-0.127,-0.009,Power Lake,Pituffik,North River,0
+2018_001_NorthMountainRoadPool_1,14/06/2018,76.5441,-68.6105,249,-0.0208,-0.161,0.005,North Mountain Road Pool,Pituffik,North River,0
+2018_011_NorthMountainRoadPool_1,18/06/2018,76.5441,-68.6105,249,-0.0186,-0.148,0.001,North Mountain Road Pool,Pituffik,North River,0
+2018_020_NorthMountainRoadPool_1,22/06/2018,76.5441,-68.6105,249,-0.0179,-0.145,-0.002,North Mountain Road Pool,Pituffik,North River,0
+2018_277_NorthMountainRoadPool_1,23/08/2018,76.5441,-68.6105,249,-0.0167,-0.137,-0.003,North Mountain Road Pool,Pituffik,North River,0
+2019_203_NorthMountainPool_30072019,30/07/2019,76.5441,-68.6105,249,-0.0147,-0.128,-0.01,North Mountain Road Pool,Pituffik,North River,0
+2018_127_PMountainPlainPool_07.07.18,07/07/2018,76.4604,-68.631,292,-0.016,-0.133,-0.005,P Mountain Plain Pool,Sioraq,South River,0
+2019_118_PMountainPlainPool_25072019,25/07/2019,76.4604,-68.631,292,-0.0126,-0.118,-0.017,P Mountain Plain Pool,Sioraq,South River,0
+2018_148_DLaunchLake_1,11/07/2018,76.5105,-68.88,86,-0.0193,-0.15,0.004,D Launch Lake,Sioraq,South River,0
+2018_200_DLaunchLake_07.08.18,07/08/2018,76.5105,-68.88,86,-0.0178,-0.141,0.001,D Launch Lake,Sioraq,South River,0
+2019_069_DLaunncLake_22072019,22/07/2019,76.5105,-68.88,86,-0.0174,-0.14,-0.001,D Launch Lake,Sioraq,South River,0

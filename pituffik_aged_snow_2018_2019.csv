@@ -1,0 +1,34 @@
+sample_id,date,latitude,longitude,elevation,d18O,d2H,dxs,site_name_original,qc_flag
+2018_085_SecretPlaceSnow_2,01/07/2018,76.5811,-68.5975,314,-0.0202,-0.148,0.014,Secret Place Snow,0
+2018_114_LakeAquaSnow_2,06/07/2018,76.5427,-68.4931,129,-0.0234,-0.172,0.015,Lake Aqua Snow,0
+2018_132_IceRampBaseSnowbank_07.07.18,07/07/2018,76.4111,-68.2997,500,-0.0246,-0.189,0.008,Ice Ramp Base Snowbank,0
+2018_129_PMountainPeakSnow_07.07.18,07/07/2018,76.4019,-68.7246,816,-0.0224,-0.169,0.01,P Mountain Peak Snow,0
+2018_150_RockyValeSnow_2,11/07/2018,76.4588,-68.4926,271,-0.0224,-0.172,0.007,Rocky Vale Snow,0
+2018_170_FantailLakeSnow_2,16/07/2018,76.4714,-68.3678,287,-0.0191,-0.143,0.01,Fantail Lake Snow,0
+2018_173_RockRingLakeSnow_2,16/07/2018,76.4784,-68.2998,299,-0.0198,-0.152,0.006,Rock Ring Lake Snow,0
+2018_177_RockRingMoraineOldSnowRamp_2,16/07/2018,76.4778,-68.2683,328,-0.0203,-0.152,0.01,Rock Ring Moraine Old Snow Ramp,0
+2018_176_RockRingMoraineRecentSnow_2,16/07/2018,76.4778,-68.2683,328,-0.0193,-0.142,0.012,Rock Ring Moraine Recent Snow,0
+2018_230_TheViewSnow_2,19/07/2018,76.5372,-68.2842,385,-0.0201,-0.151,0.01,The View Snow,0
+2018_240_IleDeLaCiteSnowField_2,24/07/2018,76.5247,-68.4614,213,-0.0195,-0.152,0.004,Ile de la Cite Snowfield,0
+2018_241_PeregrineCliffSnow_2,25/07/2018,76.5864,-68.6737,202,-0.0184,-0.144,0.003,Peregrine Cliff Snow,0
+2018_204_BackBeachSmallSnowIcePack_2,07/08/2018,76.5014,-68.9686,21,-0.0207,-0.155,0.011,Back Beach Small Snow Pack,0
+2018_224_GarnetMountainSnowFieldRemnant_2,15/08/2018,76.5775,-68.2533,262,-0.0216,-0.165,0.008,Garnet Mountain Snowfield Remnant,0
+2019_010_IceRampOldSnowRamp_17072019,17/07/2019,76.4111,-68.2997,500,-0.0199,-0.151,0.008,Ice Ramp Old Snow Ramp,0
+2019_022_IceRampOldSnowRampUnsaturatedLoose_18072019,18/07/2019,76.4111,-68.2997,500,-0.0217,-0.166,0.008,Ice Ramp Old Snow Ramp Unsaturated Loose,0
+2019_052_CapeAthollRedMossCreekSnowpack_21072019,21/07/2019,76.3353,-69.2966,258,-0.0172,-0.128,0.01,Cape Atholl Red Moss Creek Snowpack,0
+2019_043_FogbreakSnowbank_21072019,21/07/2019,76.4199,-69.1142,175,-0.0207,-0.153,0.013,Fogbreak Snowbank,0
+2019_078_IceCaveExternalDriftSnow_24072019,24/07/2019,76.4899,-68.8603,220,-0.0245,-0.19,0.006,Ice Cave External Drift Snow,0
+2019_087_WindyValeSnowbankInnerCleanSnow_24072019,24/07/2019,76.4897,-68.8342,211,-0.0205,-0.158,0.006,Windy Vale Snowbank Inner Clean Snow,0
+2019_086_WindyValeSnowbankOuterCrustSlush_24072019,24/07/2019,76.4897,-68.8342,211,-0.0201,-0.155,0.006,Windy Vale Snowbank Outer Crust/Slush,0
+2019_119_PMountainSaddle10cmSnow_25072019,25/07/2019,76.3943,-68.6921,701,-0.017,-0.125,0.011,P Mountain Saddle 10 cm Snow,0
+2019_121_PMountainSaddleSlush_25072019,25/07/2019,76.3943,-68.6921,701,-0.0188,-0.14,0.01,P Mountain Saddle Slush,0
+2019_120_PMountainSaddleSurfaceSnow_25072019,25/07/2019,76.3943,-68.6921,701,-0.0166,-0.14,-0.007,P Mountain Saddle Surface Snow,0
+2019_122_RadioMountainSnow_25072019,25/07/2019,76.3939,-68.6397,785,-0.0142,-0.117,-0.003,Radio Mountain Snow,0
+2019_154_LittleRockyValeSnowbank_27072019,27/07/2019,76.4582,-68.5046,271,-0.019,-0.149,0.003,Little Rocky Vale Snowbank,0
+2019_172_OldMineRiverSnowbankIce_27072019,27/07/2019,76.4417,-68.2875,434,-0.0191,-0.151,0.002,Old Mine River Snowbank Ice,0
+2019_173_OldMineRiverSnowbankSlush_27072019,27/07/2019,76.4417,-68.2875,434,-0.0203,-0.159,0.003,Old Mine River Snowbank Slush,0
+2019_183_IceCanyonSurfaceSnowTopLayer_29072019,29/07/2019,76.4058,-68.3144,482,-0.0183,-0.146,0,Ice Canyon Surface Snow Top Layer,0
+2019_223_LastSkiSnowbankSlush_31072019,31/07/2019,76.5586,-67.9861,574,-0.021,-0.16,0.008,Last Ski Snowbank Slush,0
+2019_220_ThreeGlacierViewUpperSnowfield_31072019,31/07/2019,76.5417,-67.8975,605,-0.0201,-0.151,0.01,Three Glacier View Upper Snowfield,0
+2019_219_WaterslideSnowfieldBlueSlush_31072019,31/07/2019,76.5397,-67.9281,574,-0.0208,-0.16,0.006,Waterslide Snowfield Blue Slush,0
+2019_218_WaterslideSnowfieldSurfaceSnow_31072019,31/07/2019,76.5397,-67.9281,574,-0.0216,-0.167,0.006,Waterslide Snowfield Surface Snow,0
